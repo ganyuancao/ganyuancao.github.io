@@ -159,6 +159,13 @@ li {
     margin-right: 0;
 }
 
+/* The dblp logo includes its wordmark: show only the emblem on its left */
+.inst-logo--dblp {
+    width: 1.03em;
+    object-fit: cover;
+    object-position: left center;
+}
+
 /* An icon after a word, like an emoji: no gap before the punctuation */
 .inst-logo--after {
     margin-right: 0;
@@ -181,7 +188,7 @@ li {
     gap: 28px;
 }
 
-.profile img {
+.profile > img {
     width: 190px;
     height: auto;
     aspect-ratio: 941 / 1024;
@@ -329,7 +336,7 @@ li {
         gap: 16px;
     }
 
-    .profile img {
+    .profile > img {
         width: 110px;
     }
 
