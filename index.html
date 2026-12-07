@@ -255,6 +255,28 @@
     <ol class="publications">
 
         <li class="publication">
+            <p class="title">Decoding Pseudorandom Code Obliviously</p>
+            <p>
+                <a href="https://www.telecom-paris.fr/sebastien-canard">Sébastien Canard</a>,
+                <u>Ganyuan Cao</u>,
+                <a href="https://sites.google.com/view/qingjuwang">Qingju Wang</a>
+                <span class="author-order">(alphabetical order)</span>
+            </p>
+            <p>IACR ePrint, 2026</p>
+            <p>
+                <a href="https://eprint.iacr.org/2026/3164">[paper]</a>
+            </p>
+            <details class="abstract">
+                <summary>abstract</summary>
+                <p>Pseudorandom codes (PRCs) enable cryptographic watermarking for large language models (LLMs), but decoding, and so watermark detection, is designated-verifier: either the key goes to every verifier, or verification becomes a service to which verifiers submit their content in the clear. The exchange is lopsided given that most queried content carries no watermark, so the verifier usually surrenders a document to be told there was nothing to find, and such a disclosure is often impermissible when the document is confidential or legally protected.</p>
+                <p>We introduce PRCs with oblivious decoding, which makes such a service safe on both sides: the verifier learns nothing about the decoding key, and the key-holding server learns nothing about the queried content. We extend the UC ideal functionality for PRCs of Cao (CANS’26) accordingly, so that decoding becomes a joint operation in which the server approves every query while the codeword stays hidden from it.</p>
+                <p>We isolate an ideal functionality for oblivious evaluation of the decoding circuit and realize it by exploiting the linearity of the LDPC-based decoder of Christ and Gunn (CRYPTO’24), using vector oblivious linear evaluation (VOLE) and oblivious transfer (OT): the parties obtain XOR shares of the syndrome, lift them to shares modulo a prime larger than the number of parity checks, so that its weight becomes a local sum, and compare that weight to the decoding threshold via a single OT lookup. The same paradigm extends to any PRC whose decoder is linear-then-threshold, that is, which accepts when the weight of an affine function of the received word is below a threshold.</p>
+                <p>In the hybrid model of this oblivious evaluation, any ideally (resp. CCA) secure PRC lifts to the full UC functionality, that of a PRC with oblivious decoding. We instantiate this with the Fujisaki–Okamoto (FO) transform of Alrabiah et al. (STOC’25), whose decoder we evaluate as a whole, opening no intermediate value. We rewrite its re-encoding check in the same linear-then-threshold shape and confine the remaining nonlinear steps to a single garbled circuit.</p>
+                <p>Routing the sparse parity-check matrix through an oblivious extended permutation (Mohassel and Sadeghian, EUROCRYPT’13), we obtain a per-query cost of O(<i>n</i> log<sup>2</sup> <i>n</i>) bits for codeword length <i>n</i>. We implement the optimized protocol with <code>libOTe</code> up to codeword length 2<sup>24</sup>, beyond the maximum output length of current LLMs.</p>
+            </details>
+        </li>
+
+        <li class="publication">
             <p class="title">Limits of Pseudorandom Codes under Adaptive Corruption</p>
             <p>Ganyuan Cao</p>
             <p>IACR ePrint, 2026</p>
@@ -269,15 +291,6 @@
                 <p>We finally show that, unlike for non-committing encryption, a programmable random oracle cannot pay this cost under noise. Errors move the decoder's queries away from any reprogrammed point, so for decoders with non-adaptive random oracle queries, every opening must still be paid for in key bits or in reprogrammed points that the decoder reads on a noticeable fraction of inputs. The random oracle thus only relocates the cost.</p>
             </details>
         </li>
-
-        <!-- <li class="publication">
-            <p class="title">Decoding Pseudorandom Code Obliviously</p>
-            <p>Ganyuan Cao</p>
-            <p>IACR ePrint, 2026</p>
-            <p>
-                <a href="TBD">[paper]</a>
-            </p>
-        </li> -->
 
         <li class="publication">
             <p class="title">A Composable View of Homomorphic Encryption and Authenticator</p>
