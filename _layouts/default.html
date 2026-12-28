@@ -23,7 +23,11 @@
             <a class="site-name" href="{{ '/' | relative_url }}">Ganyuan Cao</a>
             <p class="site-tagline">Cryptography · Télécom Paris, Institut Polytechnique de Paris</p>
         </div>
-        <button class="theme-toggle" type="button" title="Switch light / dark" aria-label="Switch light or dark theme">◐</button>
+        <div class="theme-switch" role="group" aria-label="Colour theme">
+            <button type="button" data-theme-choice="system" title="Follow the device setting">System</button>
+            <button type="button" data-theme-choice="light">Light</button>
+            <button type="button" data-theme-choice="dark">Dark</button>
+        </div>
     </header>
 
     <nav class="site-nav">
@@ -42,14 +46,31 @@
     </footer>
 
     <script>
-        document.querySelector(".theme-toggle").addEventListener("click", function () {
+        // System (no saved choice) follows the device; Light and Dark are remembered
+        (function () {
             var root = document.documentElement;
-            var saved = root.getAttribute("data-theme");
-            var dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-            var next = dark ? "light" : "dark";
-            root.setAttribute("data-theme", next);
-            try { localStorage.setItem("theme", next); } catch (e) { }
-        });
+            var buttons = document.querySelectorAll("[data-theme-choice]");
+            function show(choice) {
+                buttons.forEach(function (b) {
+                    b.setAttribute("aria-pressed", b.dataset.themeChoice === choice);
+                });
+            }
+            var saved = null;
+            try { saved = localStorage.getItem("theme"); } catch (e) { }
+            show(saved || "system");
+            buttons.forEach(function (b) {
+                b.addEventListener("click", function () {
+                    var choice = b.dataset.themeChoice;
+                    try {
+                        if (choice === "system") localStorage.removeItem("theme");
+                        else localStorage.setItem("theme", choice);
+                    } catch (e) { }
+                    if (choice === "system") root.removeAttribute("data-theme");
+                    else root.setAttribute("data-theme", choice);
+                    show(choice);
+                });
+            });
+        })();
     </script>
 </body>
 
