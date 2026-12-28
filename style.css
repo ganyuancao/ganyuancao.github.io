@@ -192,7 +192,7 @@ li::marker {
     color: var(--muted);
 }
 
-/* System · Light · Dark, the current one in full colour */
+/* Sun (light) · computer (system) · moon (dark), the current one highlighted */
 .theme-switch {
     flex: none;
     display: flex;
@@ -205,15 +205,26 @@ li::marker {
 }
 
 .theme-switch button {
-    padding: 3px 8px;
-    font: inherit;
-    font-size: 0.72rem;
-    line-height: 1.3;
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 24px;
+    padding: 0;
     color: var(--faint);
     background: none;
     border: none;
     border-radius: 4px;
     cursor: pointer;
+}
+
+.theme-switch svg {
+    width: 15px;
+    height: 15px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }
 
 .theme-switch button:hover {
