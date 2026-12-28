@@ -102,7 +102,7 @@ preprints:
   - title: "Decoding Pseudorandom Code Obliviously"
     authors:
       - name: "Sébastien Canard"
-        url: "https://www.telecom-paris.fr/sebastien-canard"
+        url: "https://scanard.github.io/"
       - name: "Ganyuan Cao"
         me: true
       - name: "Qingju Wang"
