@@ -1,0 +1,11 @@
+# The menu at the top of every page, in order.
+- title: About
+  url: /
+- title: Publications
+  url: /publications/
+- title: Teaching & Supervising
+  url: /teaching/
+- title: Services
+  url: /services/
+- title: Paper Feed
+  url: /papers/

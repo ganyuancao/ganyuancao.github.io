@@ -1,0 +1,29 @@
+---
+layout: default
+title: Publications
+description: Publications of Ganyuan Cao.
+---
+
+<h1>Publications</h1>
+
+<!-- Papers live in _data/publications.yml: add or edit them there. -->
+<h2>Conference Paper / Journal</h2>
+<ol class="pubs">
+    {%- for p in site.data.publications.conference %}
+    {% include publication.html p=p %}
+    {%- endfor %}
+</ol>
+
+<h2>Theses</h2>
+<ol class="pubs">
+    {%- for p in site.data.publications.theses %}
+    {% include publication.html p=p %}
+    {%- endfor %}
+</ol>
+
+<h2>Preprints</h2>
+<ol class="pubs">
+    {%- for p in site.data.publications.preprints %}
+    {% include publication.html p=p %}
+    {%- endfor %}
+</ol>

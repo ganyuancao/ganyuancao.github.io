@@ -4,7 +4,7 @@ layout: default
 
 <!-- ============================== PROFILE ============================== -->
 <div class="profile">
-    <img class="portrait" src="profile.jpg" alt="Ganyuan Cao">
+    <img class="portrait" src="/profile.jpg" alt="Ganyuan Cao">
     <dl class="contact">
         <dt>Email</dt>
         <dd><a href="mailto:ganyuan.cao@telecom-paris.fr">ganyuan.cao@telecom-paris.fr</a></dd>
@@ -12,9 +12,9 @@ layout: default
         <dd>4C54, Télécom Paris</dd>
         <dt>Profiles</dt>
         <dd>
-            <a href="https://scholar.google.com/citations?hl=en&amp;user=r3HOY9AAAAAJ"><img class="inst-logo" src="img/logos/scholar.svg" alt="">Google Scholar</a> ·
-            <a href="https://dblp.org/pid/224/9713.html"><img class="inst-logo inst-logo--dblp" src="img/logos/dblp.png" alt="">dblp</a> ·
-            <a href="https://orcid.org/0009-0003-7299-3347"><img class="inst-logo" src="img/logos/orcid.svg" alt="">ORCID</a>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=r3HOY9AAAAAJ"><img class="inst-logo" src="/img/logos/scholar.svg" alt="">Google Scholar</a> ·
+            <a href="https://dblp.org/pid/224/9713.html"><img class="inst-logo inst-logo--dblp" src="/img/logos/dblp.png" alt="">dblp</a> ·
+            <a href="https://orcid.org/0009-0003-7299-3347"><img class="inst-logo" src="/img/logos/orcid.svg" alt="">ORCID</a>
         </dd>
     </dl>
 </div>
@@ -26,8 +26,8 @@ layout: default
 
 <p>
     I am a doctoral researcher at
-    <a href="https://www.telecom-paris.fr/en/research/labs/information-processing-ltci/teams/cybersecurity-cryptography"><img class="inst-logo" src="img/logos/telecom-paris.svg" alt="">Télécom Paris</a>,
-    <a href="https://www.ip-paris.fr"><img class="inst-logo inst-logo--ipp" src="img/logos/ip-paris.svg" alt="">Institut Polytechnique de Paris</a>
+    <a href="https://www.telecom-paris.fr/en/research/labs/information-processing-ltci/teams/cybersecurity-cryptography"><img class="inst-logo" src="/img/logos/telecom-paris.svg" alt="">Télécom Paris</a>,
+    <a href="https://www.ip-paris.fr"><img class="inst-logo inst-logo--ipp" src="/img/logos/ip-paris.svg" alt="">Institut Polytechnique de Paris</a>
     supervised by Prof. Dr.
     <a href="https://www.telecom-paris.fr/sebastien-canard">Sébastien Canard</a>
     and Dr.
@@ -36,9 +36,9 @@ layout: default
 
 <p>
     I hold a joint Master's degree in Cyber Security from
-    <img class="inst-logo inst-logo--wordmark" src="img/logos/epfl.svg" alt="EPFL">
+    <img class="inst-logo inst-logo--wordmark" src="/img/logos/epfl.svg" alt="EPFL">
     and
-    <img class="inst-logo inst-logo--wordmark inst-logo--eth" src="img/logos/eth.svg" alt="ETH Zurich">.
+    <img class="inst-logo inst-logo--wordmark inst-logo--eth" src="/img/logos/eth.svg" alt="ETH Zurich">.
 </p>
 
 <p>My research interests include:</p>
@@ -70,7 +70,7 @@ layout: default
         upcoming submission deadlines of security conferences (Top-4, A*, A, B)
     </li>
     <li>
-        <a href="papers/">Paper Feed</a>:
+        <a href="/papers/">Paper Feed</a>:
         new arXiv and ePrint papers ranked by my keywords, updated daily
     </li>
 </ul>
@@ -78,7 +78,7 @@ layout: default
 <p>
     I snowboard 🏂. I practice
     <a href="https://fr.wikipedia.org/wiki/Aïkido">Aikido</a> 🥋. I do <a href="https://en.wikipedia.org/wiki/Aircraft_spotting">aircraft spotting</a> ✈️.
-    I play <a href="https://en.wikipedia.org/wiki/Go_(game)">Go</a> <img class="inst-logo inst-logo--after" src="img/logos/go.svg" alt="">.
+    I play <a href="https://en.wikipedia.org/wiki/Go_(game)">Go</a> <img class="inst-logo inst-logo--after" src="/img/logos/go.svg" alt="">.
 </p>
 
 <p>Feel free to contact for collaboration or just having fun together :) </p>
@@ -102,45 +102,8 @@ layout: default
     </li>
 </ul>
 
-<!-- ============================== PUBLICATIONS ============================== -->
-<!-- Papers live in _data/publications.yml: add or edit them there. -->
-<h2 id="publications">Publications</h2>
-
-<h3>Conference Paper / Journal</h3>
-<ol class="pubs">
-    {%- for p in site.data.publications.conference %}
-    {% include publication.html p=p %}
-    {%- endfor %}
-</ol>
-
-<h3>Theses</h3>
-<ol class="pubs">
-    {%- for p in site.data.publications.theses %}
-    {% include publication.html p=p %}
-    {%- endfor %}
-</ol>
-
-<h3>Preprints</h3>
-<ol class="pubs">
-    {%- for p in site.data.publications.preprints %}
-    {% include publication.html p=p %}
-    {%- endfor %}
-</ol>
-
-<!-- ============================== TEACHING & SUPERVISING ============================== -->
-<h2 id="teaching">Teaching &amp; Supervising</h2>
-
-<h3>Teaching</h3>
-<p>TBA.</p>
-
-<h3 id="supervising">Supervising</h3>
-<p>TBA.</p>
-
-<!-- ============================== COMMUNITY SERVICES ============================== -->
-<h2 id="services">Community Services</h2>
-
-<h3>Reviewer</h3>
-<ul class="plain">
-    <li>2027: IACR Eurocrypt</li>
-    <li>2026: IACR Crypto, IACR Asiacrypt, WAHC (ACM CCS Workshop)</li>
-</ul>
+<script>
+    // Old links like /#publications now go to their own page
+    var moved = { publications: "/publications/", teaching: "/teaching/", supervising: "/teaching/#supervising", services: "/services/" };
+    if (moved[location.hash.slice(1)]) location.replace(moved[location.hash.slice(1)]);
+</script>

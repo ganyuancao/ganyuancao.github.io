@@ -18,22 +18,19 @@
 </head>
 
 <body>
-    {% assign home = '/' | relative_url %}
     <header class="site-header">
         <div>
-            <a class="site-name" href="{{ home }}">Ganyuan Cao</a>
+            <a class="site-name" href="{{ '/' | relative_url }}">Ganyuan Cao</a>
             <p class="site-tagline">Cryptography · Télécom Paris, Institut Polytechnique de Paris</p>
         </div>
         <button class="theme-toggle" type="button" title="Switch light / dark" aria-label="Switch light or dark theme">◐</button>
     </header>
 
     <nav class="site-nav">
-        <a href="{{ home }}#about">About</a>
-        <a href="{{ home }}#news">News</a>
-        <a href="{{ home }}#publications">Publications</a>
-        <a href="{{ home }}#teaching">Teaching &amp; Supervising</a>
-        <a href="{{ home }}#services">Services</a>
-        <a href="{{ '/papers/' | relative_url }}" {% if page.url contains '/papers/' %}aria-current="page"{% endif %}>Paper Feed</a>
+        {%- for item in site.data.menu %}
+        {%- assign href = item.url | relative_url %}
+        <a href="{{ href }}" {% if page.url == item.url %}aria-current="page"{% endif %}>{{ item.title }}</a>
+        {%- endfor %}
     </nav>
 
     <main>

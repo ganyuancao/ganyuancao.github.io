@@ -21,7 +21,7 @@ conference:
       - label: "ePrint"
         url: "https://eprint.iacr.org/2025/1845"
       - label: "poster"
-        url: "poster/UC_for_HE_OtFMPC.pdf"
+        url: "/poster/UC_for_HE_OtFMPC.pdf"
     abstract:
       - "On-the-fly multi-party computation (OtF-MPC, López-Alt, Tromer, and Vaikuntanathan, STOC 2012) allows clients to join a computation dynamically without remaining online, while outsourcing the computation to an untrusted but powerful server. Existing OtF-MPC constructions rely on composing multi-party homomorphic encryption with zero-knowledge or succinct arguments. While both components have seen substantial efficiency and expressivity improvements in recent years, the security of their composition has not been revisited under these modern refinements."
       - "In this work, we revisit OtF-MPC through the lens of composable security. We extend the original analysis to systematically capture recent advances in these two building blocks, and to reason about their secure composition. We focus on multi-group homomorphic encryption (MGHE), a unifying abstraction that generalizes threshold and multi-key HE, and emerges as the natural backbone for OtF-MPC."
@@ -37,7 +37,7 @@ conference:
       - label: "ePrint"
         url: "https://eprint.iacr.org/2026/1657"
       - label: "slides"
-        url: "slides/UC_PRC.pdf"
+        url: "/slides/UC_PRC.pdf"
     abstract:
       - "Pseudorandom error-correcting codes (PRCs), introduced by Christ and Gunn at CRYPTO’24, combine pseudorandomness with error correction, providing a natural abstraction for robust watermarking and steganography on generative AI models. Subsequent standalone notions, which are ideal security for secret-key PRCs and CCA-style security for public-key PRCs, are oracle-based and do not capture composable use with explicit parties, sessions, and corruption."
       - "We give a UC treatment of PRCs via corruption-aware ideal functionalities for both settings. Under non-adaptive corruption, the UC notions recover the standalone ones. Under adaptive corruption, we identify a common obstruction: dummy codewords sampled before corruption, together with their neighborhoods, must later be opened as valid PRC codewords. We formalize this as a decoder-non-committing code (NC-PRC), which any adaptively UC-secure realization must induce. We then capture failures of such openings via targeted low opening capacity, show it rules out robust NC-PRCs, and prove that LDPC-based PRCs have this property hence do not admit a NC-PRC."
@@ -66,15 +66,15 @@ theses:
     authors:
       - name: "Ganyuan Cao"
         me: true
-    venue: "Master's Thesis, <img class=\"inst-logo inst-logo--wordmark\" src=\"img/logos/epfl.svg\" alt=\"EPFL\">, 2025"
+    venue: "Master's Thesis, <img class=\"inst-logo inst-logo--wordmark\" src=\"/img/logos/epfl.svg\" alt=\"EPFL\">, 2025"
     note: "Supervisors: Prof. Dr. <a href=\"https://ic-people.epfl.ch/~achiesa/\">Alessandro Chiesa</a>, <a href=\"https://cknabs.github.io\">Christian Knabenhans</a>, Dr. <a href=\"https://s-chtl.github.io\">Sylvain Chatel</a>"
     links:
       - label: "paper"
-        url: "pub/UC_for_vFHE.pdf"
+        url: "/pub/UC_for_vFHE.pdf"
       - label: "slides"
-        url: "slides/UC_for_vFHE.pdf"
+        url: "/slides/UC_for_vFHE.pdf"
       - label: "bibtex"
-        url: "bib/UC_for_vFHE.bib"
+        url: "/bib/UC_for_vFHE.bib"
     abstract:
       - "Homomorphic Encryption (HE) is a powerful cryptographic tool that enables computations on encrypted data, with the resulting ciphertexts reflecting the same operations as if they were executed on plaintexts. Notably, HE has been extended to a multi-party setting to facilitate collaborative computation on encrypted inputs from multiple sources. This capability is particularly valuable in fields such as cloud computing and privacy-preserving machine learning since it naturally serves as a secure multiparty computation (MPC), which guarantees the confidentiality of inputs from users."
       - "However, while HE effectively preserves privacy, it does not inherently ensure the integrity of the inputs from users and the computed results. Guaranteeing this is vital for real-world applications that necessitate both confidentiality and integrity."
@@ -87,13 +87,13 @@ theses:
     authors:
       - name: "Ganyuan Cao"
         me: true
-    venue: "Master's Semester Project, <img class=\"inst-logo inst-logo--wordmark inst-logo--eth\" src=\"img/logos/eth.svg\" alt=\"ETH Zurich\">, 2023"
+    venue: "Master's Semester Project, <img class=\"inst-logo inst-logo--wordmark inst-logo--eth\" src=\"/img/logos/eth.svg\" alt=\"ETH Zurich\">, 2023"
     note: "Supervisors: Prof. Dr. Ueli Maurer, Dr. <a href=\"https://fabiobanfi.com\">Fabio Banfi</a>"
     links:
       - label: "paper"
-        url: "pub/SCB_AEAD.pdf"
+        url: "/pub/SCB_AEAD.pdf"
       - label: "bibtex"
-        url: "bib/SCB_AEAD.bib"
+        url: "/bib/SCB_AEAD.bib"
     abstract:
       - "Secure Code Book (SCB) mode of operation, proposed by Banfi, is the first length-preserving encryption (LPE) scheme that achieves semantic (IND-CPA) security. SCB mode can be considered as a variant of ECB mode but resolving the problem of block repetition in ECB by constructing repetition signals that include repetition counter and the hash of the corresponding message block. In contrast to prior constructions, SCB mode trades for stronger security at the cost of imperfect correctness, thereby prompting the study on the trade-off between security and correctness in a symmetric encryption scheme."
       - "This work re-evaluates the security and correctness of the SCB mode. We present a proof of security under a relaxed assumption that each block is not repeated for more than 2<sup>σ</sup> times (where σ denotes the security parameter), showing that semantic security is still achievable with smaller security parameter. We also prove the correctness of the scheme taking counter values into consideration during the decryption, which leads to a better correctness. To enhance the correctness of SCB mode in case of ciphertext reordering, we introduce the sliding windows technique, enabling dynamic updates of the valid counter range. Furthermore, we follow the Encode-then-Encipher paradigm to extend the SCB mode to a length-preserving AEAD scheme under the assumption that there is at least one repeated block. Our construction serves a preliminary attempt towards length-preserving AEAD."
