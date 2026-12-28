@@ -1,0 +1,11 @@
+title: Ganyuan Cao
+description: >-
+  Ganyuan Cao, doctoral researcher in cryptography at Télécom Paris,
+  Institut Polytechnique de Paris.
+url: https://ganyuancao.github.io
+baseurl: ""
+
+markdown: kramdown
+
+exclude:
+  - README.md

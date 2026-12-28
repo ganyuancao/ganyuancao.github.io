@@ -1,355 +1,146 @@
-<!DOCTYPE html>
-<html lang="en">
+---
+layout: default
+---
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ganyuan Cao - Homepage</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+<!-- ============================== PROFILE ============================== -->
+<div class="profile">
+    <img class="portrait" src="profile.jpg" alt="Ganyuan Cao">
+    <dl class="contact">
+        <dt>Email</dt>
+        <dd><a href="mailto:ganyuan.cao@telecom-paris.fr">ganyuan.cao@telecom-paris.fr</a></dd>
+        <dt>Office</dt>
+        <dd>4C54, Télécom Paris</dd>
+        <dt>Profiles</dt>
+        <dd>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=r3HOY9AAAAAJ"><img class="inst-logo" src="img/logos/scholar.svg" alt="">Google Scholar</a> ·
+            <a href="https://dblp.org/pid/224/9713.html"><img class="inst-logo inst-logo--dblp" src="img/logos/dblp.png" alt="">dblp</a> ·
+            <a href="https://orcid.org/0009-0003-7299-3347"><img class="inst-logo" src="img/logos/orcid.svg" alt="">ORCID</a>
+        </dd>
+    </dl>
+</div>
 
-<body>
+<!-- ============================== ABOUT ============================== -->
+<h2 id="about">About Me</h2>
 
-    <!-- ============================== NAVIGATION ============================== -->
-    <div class="nav">
-        <a href="#about">About</a>
-        <a href="#news">News</a>
-        <a href="#publications">Publications</a>
-        <span class="nav-group">
-            <a href="#teaching" class="nav-sub">Teaching</a>
-            <span class="nav-sep">&amp;</span>
-            <a href="#supervising" class="nav-sub">Supervising</a>
-        </span>
-        <a href="#services">Community Services</a>
-        <a href="papers/">Paper Feed</a>
-    </div>
+<p>Hello! My name is Ganyuan. You can also call me "Gan".</p>
 
-    <!-- ============================== PROFILE HEADER ============================== -->
-    <div class="profile">
-        <img src="profile.jpg" alt="Ganyuan Cao">
-        <div>
-            <h1>Ganyuan Cao</h1>
-            <p>
-                <strong>Contact</strong>:
-                <a href="mailto:ganyuan.cao@telecom-paris.fr">ganyuan.cao@telecom-paris.fr</a>
-            </p>
-            <p><strong>Office</strong>: 4C54 at Télécom Paris</p>
-            <p>
-                <strong>Profiles</strong>:
-                <a href="https://scholar.google.com/citations?hl=en&amp;user=r3HOY9AAAAAJ"><img class="inst-logo" src="img/logos/scholar.svg" alt="">Google Scholar</a> ·
-                <a href="https://dblp.org/pid/224/9713.html"><img class="inst-logo inst-logo--dblp" src="img/logos/dblp.png" alt="">dblp</a> ·
-                <a href="https://orcid.org/0009-0003-7299-3347"><img class="inst-logo" src="img/logos/orcid.svg" alt="">ORCID</a>
-            </p>
-        </div>
-    </div>
+<p>
+    I am a doctoral researcher at
+    <a href="https://www.telecom-paris.fr/en/research/labs/information-processing-ltci/teams/cybersecurity-cryptography"><img class="inst-logo" src="img/logos/telecom-paris.svg" alt="">Télécom Paris</a>,
+    <a href="https://www.ip-paris.fr"><img class="inst-logo inst-logo--ipp" src="img/logos/ip-paris.svg" alt="">Institut Polytechnique de Paris</a>
+    supervised by Prof. Dr.
+    <a href="https://www.telecom-paris.fr/sebastien-canard">Sébastien Canard</a>
+    and Dr.
+    <a href="https://sites.google.com/view/qingjuwang">Qingju Wang</a>.
+</p>
 
-    <!-- ============================== ABOUT ============================== -->
-    <h2 id="about">About Me</h2>
+<p>
+    I hold a joint Master's degree in Cyber Security from
+    <img class="inst-logo inst-logo--wordmark" src="img/logos/epfl.svg" alt="EPFL">
+    and
+    <img class="inst-logo inst-logo--wordmark inst-logo--eth" src="img/logos/eth.svg" alt="ETH Zurich">.
+</p>
 
-    <p>Hello! My name is Ganyuan. You can also call me "Gan".</p>
+<p>My research interests include:</p>
+<ul>
+    <li>
+        Securing agentic and LLM systems with cryptographic primitives,
+        e.g., verifiable inference with zero-knowledge proofs (zkLLM), watermarking
+        with pseudorandom codes (PRC), and data and model sovereignty with MPC...
+    </li>
+    <li>
+        Provable security with Universal Composability (UC), Game-Based Proofs,
+        with particular interest in Idealized Models e.g., ROM... (always interested)
+    </li>
+</ul>
 
-    <p>
-        I am a doctoral researcher at
-        <a href="https://www.telecom-paris.fr/en/research/labs/information-processing-ltci/teams/cybersecurity-cryptography">
-            <img class="inst-logo" src="img/logos/telecom-paris.svg" alt="">Télécom Paris</a>, <a href="https://www.ip-paris.fr"><img class="inst-logo inst-logo--ipp" src="img/logos/ip-paris.svg" alt="">Institut Polytechnique de Paris</a>
-        supervised by Prof. Dr.
-        <a href="https://www.telecom-paris.fr/sebastien-canard">Sébastien Canard</a>
-        and Dr.
-        <a href="https://sites.google.com/view/qingjuwang">Qingju Wang</a>.
-    </p>
+<p>Some useful tools:</p>
+<ul>
+    <li>
+        <a href="https://github.com/ganyuancao/CryptoSearch">CryptoSearch</a>:
+        a tool I made to make finding citation keys in
+        <a href="https://cryptobib.di.ens.fr">CryptoBib</a> easier :)
+    </li>
+    <li>
+        <a href="https://cryptobib.di.ens.fr">CryptoBib</a>:
+        BibTeX database of cryptography papers
+    </li>
+    <li>
+        <a href="https://sec-deadlines.github.io/?type=Conferences&amp;rank=Security%20Top-4,A*,A,B">Security Deadlines</a>:
+        upcoming submission deadlines of security conferences (Top-4, A*, A, B)
+    </li>
+    <li>
+        <a href="papers/">Paper Feed</a>:
+        new arXiv and ePrint papers ranked by my keywords, updated daily
+    </li>
+</ul>
 
-    <p>
-        I hold a joint Master's degree in Cyber Security from
-        <img class="inst-logo inst-logo--wordmark" src="img/logos/epfl.svg" alt="EPFL">
-        and
-        <img class="inst-logo inst-logo--wordmark inst-logo--eth" src="img/logos/eth.svg" alt="ETH Zurich">.
-    </p>
+<p>
+    I snowboard 🏂. I practice
+    <a href="https://fr.wikipedia.org/wiki/Aïkido">Aikido</a> 🥋. I do <a href="https://en.wikipedia.org/wiki/Aircraft_spotting">aircraft spotting</a> ✈️.
+    I play <a href="https://en.wikipedia.org/wiki/Go_(game)">Go</a> <img class="inst-logo inst-logo--after" src="img/logos/go.svg" alt="">.
+</p>
 
-    <p>My research interests include:</p>
-    <ul>
-        <li>
-            Securing agentic and LLM systems with cryptographic primitives,
-            e.g., verifiable inference with zero-knowledge proofs (zkLLM), watermarking
-            with pseudorandom codes (PRC), and data and model sovereignty with MPC...
-        </li>
-        <li>
-            Provable security with Universal Composability (UC), Game-Based Proofs,
-            with particular interest in Idealized Models e.g., ROM... (always interested)
-        </li>
-    </ul>
+<p>Feel free to contact for collaboration or just having fun together :) </p>
 
-    <p>Some useful tools:</p>
-    <ul>
-        <li>
-            <a href="https://github.com/ganyuancao/CryptoSearch">CryptoSearch</a>:
-            a tool I made to make finding citation keys in
-            <a href="https://cryptobib.di.ens.fr">CryptoBib</a> easier :)
-        </li>
-        <li>
-            <a href="https://cryptobib.di.ens.fr">CryptoBib</a>:
-            BibTeX database of cryptography papers
-        </li>
-        <li>
-            <a href="https://sec-deadlines.github.io/?type=Conferences&amp;rank=Security%20Top-4,A*,A,B">Security Deadlines</a>:
-            upcoming submission deadlines of security conferences (Top-4, A*, A, B)
-        </li>
-        <li>
-            <a href="papers/">Paper Feed</a>:
-            new arXiv and ePrint papers ranked by my keywords, updated daily
-        </li>
-    </ul>
+<!-- ============================== NEWS ============================== -->
+<h2 id="news">News</h2>
 
-    <p>
-        I snowboard 🏂. I practice
-        <a href="https://fr.wikipedia.org/wiki/Aïkido">Aikido</a> 🥋. I do <a href="https://en.wikipedia.org/wiki/Aircraft_spotting">aircraft spotting</a> ✈️.
-        I play <a href="https://en.wikipedia.org/wiki/Go_(game)">Go</a> <img class="inst-logo inst-logo--after" src="img/logos/go.svg" alt="">.
-    </p>
+<ul class="news">
+    <li>
+        Our work
+        <a href="https://eprint.iacr.org/2025/1845">HE-based On-the-Fly MPC, Revisited: Universal Composability,
+            Approximate and Imperfect Computation, Circuit Privacy</a>
+        is accepted at
+        <a href="https://asiacrypt.iacr.org/2026/">Asiacrypt 2026</a>.
+    </li>
+    <li>
+        Our work
+        <a href="https://eprint.iacr.org/2026/1657">Ideal Pseudorandom Code, Revisited</a>
+        is accepted at
+        <a href="https://asiacrypt.iacr.org/2026/">CANS 2026</a>.
+    </li>
+</ul>
 
-    <p>Feel free to contact for collaboration or just having fun together :) </p>
+<!-- ============================== PUBLICATIONS ============================== -->
+<!-- Papers live in _data/publications.yml: add or edit them there. -->
+<h2 id="publications">Publications</h2>
 
-    <!-- ============================== NEWS ============================== -->
-    <h2 id="news">News</h2>
+<h3>Conference Paper / Journal</h3>
+<ol class="pubs">
+    {%- for p in site.data.publications.conference %}
+    {% include publication.html p=p %}
+    {%- endfor %}
+</ol>
 
-    <ul>
-        <li>
-            Our work
-            <a href="https://eprint.iacr.org/2025/1845">
-                HE-based On-the-Fly MPC, Revisited: Universal Composability,
-                Approximate and Imperfect Computation, Circuit Privacy</a>
-            is accepted at
-            <a href="https://asiacrypt.iacr.org/2026/">Asiacrypt 2026</a>.
-        </li>
+<h3>Theses</h3>
+<ol class="pubs">
+    {%- for p in site.data.publications.theses %}
+    {% include publication.html p=p %}
+    {%- endfor %}
+</ol>
 
-        <li>
-            Our work
-            <a href="https://eprint.iacr.org/2026/1657">
-                Ideal Pseudorandom Code, Revisited</a>
-            is accepted at
-            <a href="https://asiacrypt.iacr.org/2026/">CANS 2026</a>.
-        </li>
-    </ul>
+<h3>Preprints</h3>
+<ol class="pubs">
+    {%- for p in site.data.publications.preprints %}
+    {% include publication.html p=p %}
+    {%- endfor %}
+</ol>
 
-    <!-- ============================== PUBLICATIONS ============================== -->
-    <h2 id="publications">Publications</h2>
+<!-- ============================== TEACHING & SUPERVISING ============================== -->
+<h2 id="teaching">Teaching &amp; Supervising</h2>
 
-    <!-- ---------- Conference / Journal ---------- -->
-    <h3>Conference Paper / Journal</h3>
-    <ol class="publications">
+<h3>Teaching</h3>
+<p>TBA.</p>
 
-        <li class="publication">
-            <p class="title">
-                HE-based On-the-Fly MPC, Revisited: Universal Composability,
-                Approximate and Imperfect Computation, Circuit Privacy
-            </p>
-            <p>
-                <u>Ganyuan Cao</u>,
-                <a href="https://s-chtl.github.io">Sylvain Chatel</a>,
-                <a href="https://cknabs.github.io">Christian Knabenhans</a>
-                <span class="author-order">(alphabetical order)</span>
-            </p>
-            <p> <a href="https://asiacrypt.iacr.org/2026/">Asiacrypt 2026</a> </p>
-            <p>
-                <a href="https://eprint.iacr.org/2025/1845">[ePrint]</a>
-                <a href="poster/UC_for_HE_OtFMPC.pdf">[poster]</a>
-            </p>
-            <details class="abstract">
-                <summary>abstract</summary>
-                <p>On-the-fly multi-party computation (OtF-MPC, López-Alt, Tromer, and Vaikuntanathan, STOC 2012) allows clients to join a computation dynamically without remaining online, while outsourcing the computation to an untrusted but powerful server. Existing OtF-MPC constructions rely on composing multi-party homomorphic encryption with zero-knowledge or succinct arguments. While both components have seen substantial efficiency and expressivity improvements in recent years, the security of their composition has not been revisited under these modern refinements.</p>
-                <p>In this work, we revisit OtF-MPC through the lens of composable security. We extend the original analysis to systematically capture recent advances in these two building blocks, and to reason about their secure composition. We focus on multi-group homomorphic encryption (MGHE), a unifying abstraction that generalizes threshold and multi-key HE, and emerges as the natural backbone for OtF-MPC.</p>
-                <p>Our contributions are fourfold. (1) We introduce the first Universal Composability (UC) ideal functionality for MGHE, jointly modeling client and server privacy, approximate or imperfect computation, and threshold security. (2) We define fine-grained security notions for MGHE and show that they are sufficient to realize this functionality against semi-malicious adversaries. (3) We revisit generic compilers that combine MGHE with any-simulation-extractable zkSNARKs, and prove that they realize OtF-MPC against fully malicious adversaries. (4) We introduce a split-witness ideal functionality for NIZKs, which separates the witness component that must be supplied by the ideal adversary from an existential component that only needs to be certified. We show that a Naor–Yung-style composition of MGHE and split-witness NIZKs realizes OtF-MPC while avoiding full extraction from the NIZK.</p>
-            </details>
-        </li>
+<h3 id="supervising">Supervising</h3>
+<p>TBA.</p>
 
-        <li class="publication">
-            <p class="title">Ideal Pseudorandom Code, Revisited</p>
-            <p>Ganyuan Cao</p>
-            <p> <a href="https://asiacrypt.iacr.org/2026/">CANS 2026</a> </p>
-            <p>
-                <a href="https://eprint.iacr.org/2026/1657">[ePrint]</a>
-                <a href="slides/UC_PRC.pdf">[slides]</a>
-            </p>
-            <details class="abstract">
-                <summary>abstract</summary>
-                <p>Pseudorandom error-correcting codes (PRCs), introduced by Christ and Gunn at CRYPTO’24, combine pseudorandomness with error correction, providing a natural abstraction for robust watermarking and steganography on generative AI models. Subsequent standalone notions, which are ideal security for secret-key PRCs and CCA-style security for public-key PRCs, are oracle-based and do not capture composable use with explicit parties, sessions, and corruption.</p>
-                <p>We give a UC treatment of PRCs via corruption-aware ideal functionalities for both settings. Under non-adaptive corruption, the UC notions recover the standalone ones. Under adaptive corruption, we identify a common obstruction: dummy codewords sampled before corruption, together with their neighborhoods, must later be opened as valid PRC codewords. We formalize this as a decoder-non-committing code (NC-PRC), which any adaptively UC-secure realization must induce. We then capture failures of such openings via targeted low opening capacity, show it rules out robust NC-PRCs, and prove that LDPC-based PRCs have this property hence do not admit a NC-PRC.</p>
-                <p>On the positive side, we sketch two compilers to lift error-correcting codes to admit NC-PRCs: a secret-key one from a puncturable PRF and indistinguishability obfuscation (iO), and a public-key one from a smooth projective hash function (SPHF), both evading the barrier via programmable acceptance.</p>
-                <p>Finally, we identify a fresh-codeword explanation barrier for public-key PRCs: accepted unseen codewords cannot be explained from public information without violating pseudorandomness, hence public-key UC realizations require a trapdoor or an idealized setup, and PRC-based watermark detection is inherently designated-verifier.</p>
-            </details>
-        </li>
+<!-- ============================== COMMUNITY SERVICES ============================== -->
+<h2 id="services">Community Services</h2>
 
-        <li class="publication">
-            <p class="title">
-                Proof of Contribution: A Modification of Proof of Work to Increase Mining Efficiency
-            </p>
-            <p>
-                Tengfei Xue, Yuyu Yuan, Zahir Ahmed, Krishna Moniz,
-                <u>Ganyuan Cao</u>, Cong Wang
-                <span class="author-order">(contribution order)</span>
-            </p>
-            <p>IEEE COMPSAC, 2018</p>
-            <p>
-                <a href="https://ieeexplore.ieee.org/document/8377721">[paper]</a>
-            </p>
-            <details class="abstract">
-                <summary>abstract</summary>
-                <p>Proof-of-Work based blockchain wastes an enormous amount of electricity and requires expensive mining equipment. This phenomenon is getting worse and worse. We propose a new consensus protocol for cryptocurrency built on top of Bitcoin protocol, which combines Proof-of-Work component with our new algorithm Proof-of-Contribution(PoC). PoC algorithm reduces the energy consumption for Bitcoin mining by rewarding the calculation difficulty of a cryptographic puzzle. Further, when miners no longer get block rewards, they receive difficulty rewards along with the regular mining fee which motivates mining. We explored different attacking scenarios and show that the network resilient to these attacks is comparable to Proof-of-Work(PoW). Finally, we designed two experiments to simulate mining and detect the changes of difficulty to prove PoC offering a new cryptocurrency algorithm which is energy-efficient.</p>
-            </details>
-        </li>
-
-    </ol>
-
-    <!-- ---------- Theses ---------- -->
-    <h3>Theses</h3>
-    <ol class="publications">
-
-        <li class="publication">
-            <p class="title">
-                A Composable View of Verifiable Homomorphic Encryption in Multi-Party Settings
-            </p>
-            <p>Ganyuan Cao</p>
-            <p>Master's Thesis, <img class="inst-logo inst-logo--wordmark" src="img/logos/epfl.svg" alt="EPFL">, 2025</p>
-            <p>
-                Supervisors: Prof. Dr.
-                <a href="https://ic-people.epfl.ch/~achiesa/">Alessandro Chiesa</a>,
-                <a href="https://cknabs.github.io">Christian Knabenhans</a>, Dr.
-                <a href="https://s-chtl.github.io">Sylvain Chatel</a>
-            </p>
-            <p>
-                <a href="pub/UC_for_vFHE.pdf">[paper]</a>
-                <a href="slides/UC_for_vFHE.pdf">[slides]</a>
-                <a href="bib/UC_for_vFHE.bib">[bibtex]</a>
-            </p>
-            <details class="abstract">
-                <summary>abstract</summary>
-                <p>Homomorphic Encryption (HE) is a powerful cryptographic tool that enables computations on encrypted data, with the resulting ciphertexts reflecting the same operations as if they were executed on plaintexts. Notably, HE has been extended to a multi-party setting to facilitate collaborative computation on encrypted inputs from multiple sources. This capability is particularly valuable in fields such as cloud computing and privacy-preserving machine learning since it naturally serves as a secure multiparty computation (MPC), which guarantees the confidentiality of inputs from users.</p>
-                <p>However, while HE effectively preserves privacy, it does not inherently ensure the integrity of the inputs from users and the computed results. Guaranteeing this is vital for real-world applications that necessitate both confidentiality and integrity.</p>
-                <p>Establishing a security model for HE presents challenges due to its novel nature and the complexity of its use cases. Achieving integrity alongside confidentiality requires the integration of HE with other cryptographic tools, such as (Zero-Knowledge) Succinct Non-Interactive Arguments of Knowledge (zkSNARKs). Traditional game-based security models often struggle to encapsulate the intricate interactions that arise from such compositions, especially in the multi-party setting.</p>
-                <p>In this thesis, we revisit the security properties of HE in a multi-party setting by introducing new game-based security notions. From the perspective of composable security, we analyze the conditions for realizing an ideal functionality of HE in multi-party settings in the Universal Composability (UC) framework by establishing a reduction from the UC functionality to our proposed game-based notions.</p>
-                <p>We then extend this functionality by composing it with zkSNARKs to provide integrity through verifiable computation. We prove that this composition realizes an on-the-fly MPC system introduced by López-Alt et al. at STOC’13, which leverages an untrusted yet powerful server to assist computations over inputs from dynamically joining parties. We prove security against a malicious adversary capable of statically corrupting a subset of clients and the server. Our analysis addresses both confidentiality and integrity from the perspectives of clients and the server: client inputs remain private and non-malleable, while the server’s circuits are kept confidential, and the correctness of evaluations is verifiable.</p>
-                <p>In this thesis, we provide a dual-perspective analysis of composable security for HE in a multi-party setting, focusing on both the secure realization of the primitive and its security when composed with other cryptographic building blocks in a larger system.</p>
-            </details>
-        </li>
-
-        <li class="publication">
-            <p class="title">Revisiting and Enhancing SCB Mode towards Length-Preserving AEAD</p>
-            <p>Ganyuan Cao</p>
-            <p>Master's Semester Project, <img class="inst-logo inst-logo--wordmark inst-logo--eth" src="img/logos/eth.svg" alt="ETH Zurich">, 2023</p>
-            <p>
-                Supervisors: Prof. Dr. Ueli Maurer, Dr.
-                <a href="https://fabiobanfi.com">Fabio Banfi</a>
-            </p>
-            <p>
-                <a href="pub/SCB_AEAD.pdf">[paper]</a>
-                <a href="bib/SCB_AEAD.bib">[bibtex]</a>
-            </p>
-            <details class="abstract">
-                <summary>abstract</summary>
-                <p>Secure Code Book (SCB) mode of operation, proposed by Banfi, is the first length-preserving encryption (LPE) scheme that achieves semantic (IND-CPA) security. SCB mode can be considered as a variant of ECB mode but resolving the problem of block repetition in ECB by constructing repetition signals that include repetition counter and the hash of the corresponding message block. In contrast to prior constructions, SCB mode trades for stronger security at the cost of imperfect correctness, thereby prompting the study on the trade-off between security and correctness in a symmetric encryption scheme.</p>
-                <p>This work re-evaluates the security and correctness of the SCB mode. We present a proof of security under a relaxed assumption that each block is not repeated for more than 2<sup>σ</sup> times (where σ denotes the security parameter), showing that semantic security is still achievable with smaller security parameter. We also prove the correctness of the scheme taking counter values into consideration during the decryption, which leads to a better correctness. To enhance the correctness of SCB mode in case of ciphertext reordering, we introduce the sliding windows technique, enabling dynamic updates of the valid counter range. Furthermore, we follow the Encode-then-Encipher paradigm to extend the SCB mode to a length-preserving AEAD scheme under the assumption that there is at least one repeated block. Our construction serves a preliminary attempt towards length-preserving AEAD.</p>
-            </details>
-        </li>
-
-    </ol>
-
-    <!-- ---------- Preprints ---------- -->
-    <h3>Preprints</h3>
-    <ol class="publications">
-
-        <li class="publication">
-            <p class="title">Decoding Pseudorandom Code Obliviously</p>
-            <p>
-                <a href="https://www.telecom-paris.fr/sebastien-canard">Sébastien Canard</a>,
-                <u>Ganyuan Cao</u>,
-                <a href="https://sites.google.com/view/qingjuwang">Qingju Wang</a>
-                <span class="author-order">(alphabetical order)</span>
-            </p>
-            <p>IACR ePrint, 2026</p>
-            <p>
-                <a href="https://eprint.iacr.org/2026/3164">[paper]</a>
-            </p>
-            <details class="abstract">
-                <summary>abstract</summary>
-                <p>Pseudorandom codes (PRCs) enable cryptographic watermarking for large language models (LLMs), but decoding, and so watermark detection, is designated-verifier: either the key goes to every verifier, or verification becomes a service to which verifiers submit their content in the clear. The exchange is lopsided given that most queried content carries no watermark, so the verifier usually surrenders a document to be told there was nothing to find, and such a disclosure is often impermissible when the document is confidential or legally protected.</p>
-                <p>We introduce PRCs with oblivious decoding, which makes such a service safe on both sides: the verifier learns nothing about the decoding key, and the key-holding server learns nothing about the queried content. We extend the UC ideal functionality for PRCs of Cao (CANS’26) accordingly, so that decoding becomes a joint operation in which the server approves every query while the codeword stays hidden from it.</p>
-                <p>We isolate an ideal functionality for oblivious evaluation of the decoding circuit and realize it by exploiting the linearity of the LDPC-based decoder of Christ and Gunn (CRYPTO’24), using vector oblivious linear evaluation (VOLE) and oblivious transfer (OT): the parties obtain XOR shares of the syndrome, lift them to shares modulo a prime larger than the number of parity checks, so that its weight becomes a local sum, and compare that weight to the decoding threshold via a single OT lookup. The same paradigm extends to any PRC whose decoder is linear-then-threshold, that is, which accepts when the weight of an affine function of the received word is below a threshold.</p>
-                <p>In the hybrid model of this oblivious evaluation, any ideally (resp. CCA) secure PRC lifts to the full UC functionality, that of a PRC with oblivious decoding. We instantiate this with the Fujisaki–Okamoto (FO) transform of Alrabiah et al. (STOC’25), whose decoder we evaluate as a whole, opening no intermediate value. We rewrite its re-encoding check in the same linear-then-threshold shape and confine the remaining nonlinear steps to a single garbled circuit.</p>
-                <p>Routing the sparse parity-check matrix through an oblivious extended permutation (Mohassel and Sadeghian, EUROCRYPT’13), we obtain a per-query cost of O(<i>n</i> log<sup>2</sup> <i>n</i>) bits for codeword length <i>n</i>. We implement the optimized protocol with <code>libOTe</code> up to codeword length 2<sup>24</sup>, beyond the maximum output length of current LLMs.</p>
-            </details>
-        </li>
-
-        <li class="publication">
-            <p class="title">Limits of Pseudorandom Codes under Adaptive Corruption</p>
-            <p>Ganyuan Cao</p>
-            <p>IACR ePrint, 2026</p>
-            <p>
-                <a href="https://eprint.iacr.org/2026/2882">[paper]</a>
-            </p>
-            <details class="abstract">
-                <summary>abstract</summary>
-                <p>Pseudorandom codes (PRCs) hide messages in strings that look uniformly random to anyone without the decoder key. If the key may be stolen after some codewords have been sent, security requires that these codewords and the stolen key be indistinguishable from uniform strings, chosen independently of the messages, together with a key that decodes each of them to its message. Since such a string carries no information about its message, the key must store the link. We ask how many key bits this takes.</p>
-                <p>We first isolate an information-theoretic object, <em><i>q</i>-use codes</em>, whose key and <i>q</i> codewords are generated together and whose codewords are perfectly uniform. We show that every adaptively secure PRC yields a <i>q</i>-use code with the same key length, namely its opened key together with the uniform strings it opens. Lower bounds on the key length of <i>q</i>-use codes therefore apply to every adaptively secure PRC, and they hold unconditionally, since their proofs involve no hardness assumption.</p>
-                <p>We then show that every opening costs key bits beyond the length of the opened message. Without errors, the key needs ω(log λ) extra bits to decode the codeword itself; under random noise of correlation ρ, it needs (1/ρ<sup>2</sup>)·ω(log λ) extra bits to decode most noisy copies; and if every error pattern up to a constant fraction of the length must be corrected, it needs, for every alphabet, a constant fraction of the codeword, which we call the robustness tax. Hence, as for non-committing encryption, adaptively secure PRCs need an a-priori bound on the number of openings, but each opening costs more. For non-committing encryption, the cost is the message length, whereas for PRCs, soundness and robustness add a cost on top. We give simple stateful codes that meet these bounds, showing that they are essentially tight, and turn them into stateful PRCs with perfect bounded adaptive security.</p>
-                <p>We finally show that, unlike for non-committing encryption, a programmable random oracle cannot pay this cost under noise. Errors move the decoder's queries away from any reprogrammed point, so for decoders with non-adaptive random oracle queries, every opening must still be paid for in key bits or in reprogrammed points that the decoder reads on a noticeable fraction of inputs. The random oracle thus only relocates the cost.</p>
-            </details>
-        </li>
-
-        <li class="publication">
-            <p class="title">A Composable View of Homomorphic Encryption and Authenticator</p>
-            <p>Ganyuan Cao</p>
-            <p>IACR ePrint, 2024</p>
-            <p>
-                <a href="https://eprint.iacr.org/2024/1231">[paper]</a>
-            </p>
-            <details class="abstract">
-                <summary>abstract</summary>
-                <p>Homomorphic Encryption (HE) is a cutting-edge cryptographic technique that enables computations on encrypted data to be mirrored on the original data. This has quickly attracted substantial interest from the research community due to its extensive practical applications, such as in cloud computing and privacy-preserving machine learning.</p>
-                <p>In addition to confidentiality, the importance of authenticity has emerged to ensure data integrity during transmission and evaluation. To address authenticity, various primitives have been developed including Homomorphic Authenticator (HA). Corresponding security notions have also been introduced by extending the existing notions to their homomorphic versions.</p>
-                <p>Despite these advancements, formalizing the security of HE and HA remains challenging due to the novelty of these primitives and complexity of application scenarios involving message evaluation. It is inconclusive which definitions in this zoo of notions are insufficient or overly complex. Moreover, HE and HA are designed to be combined to construct a secure communication channel that ensures both confidentiality and authenticity. However, the security of such compositions is not always clear when game-based notions are used to formalize security.</p>
-                <p>To bridge this gap, we conduct a constructive analysis through the lens of composable security. This method enables us to examine the security properties of each primitive in isolation and to more effectively evaluate their security when integrated into a larger system. We introduce the concepts of a confidential channel and an authenticated channel to specify the security requirements for HE and HA, respectively. We make a comparison with existing game-based notions to determine whether they adequately capture the intended security objectives.</p>
-                <p>We then analyze whether the composition of HE and HA constructs a Homomorphic Authenticated Encryption (HAE) that provides both confidentiality and authenticity in presence of message evaluation. Specifically, we examine a serial composition of HE and HA, corresponding to Encrypt-then-MAC (EtM) composition for constructing classical AE.</p>
-            </details>
-        </li>
-
-        <li class="publication">
-            <p class="title">Decryption Indistinguishability under Chosen Control Flow</p>
-            <p>Ganyuan Cao</p>
-            <p>IACR ePrint, 2024</p>
-            <p>
-                <a href="https://eprint.iacr.org/2024/598">[paper]</a>
-            </p>
-            <details class="abstract">
-                <summary>abstract</summary>
-                <p>Security proofs for cryptographic primitives typically assume operations are executed in the correct sequence; however, insecure implementations or software-level attacks can disrupt control flows, potentially invalidating these guarantees. To address this issue, we introduce a new security notion, IND-CFA, which formalizes decryption security in the presence of adversarially controlled execution flows. Using this notion, we investigate the control flows under which a cryptographic scheme remains secure, providing insights into secure implementation practices. We revisit the Encrypt-then-MAC paradigm, underscoring the crucial role of operation sequencing in ensuring the security of authenticated encryption schemes built using this method. Additionally, we provide a detailed analysis of the Encode-then-Encipher (EtE) paradigm, a widely adopted approach for constructing robust AE schemes, revealing its vulnerability to adversarial control flows that can enable attackers to infer low-entropy values in the presence of multiple failure conditions.</p>
-            </details>
-        </li>
-
-    </ol>
-
-    <!-- ============================== TEACHING & SUPERVISING ============================== -->
-    <h2 id="teaching">Teaching &amp; Supervising</h2>
-
-    <!-- ---------- Teaching ---------- -->
-    <h3>Teaching</h3>
-    <p>TBA.</p>
-
-    <!-- ---------- Supervising ---------- -->
-    <h3 id="supervising">Supervising</h3>
-    <p>TBA.</p>
-
-
-    <!-- ============================== COMMUNITY SERVICES ============================== -->
-    <h2 id="services">Community Services</h2>
-
-    <h3>Reviewer</h3>
-    <ul class="service-list">
-        <li>
-            <p>2027: IACR Eurocrypt</p>
-        </li>
-        <li>
-            <p>2026: IACR Crypto, IACR Asiacrypt, WAHC (ACM CCS Workshop)</p>
-        </li>
-    </ul>
-
-</body>
-
-</html>
+<h3>Reviewer</h3>
+<ul class="plain">
+    <li>2027: IACR Eurocrypt</li>
+    <li>2026: IACR Crypto, IACR Asiacrypt, WAHC (ACM CCS Workshop)</li>
+</ul>

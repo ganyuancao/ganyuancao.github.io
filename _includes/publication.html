@@ -1,0 +1,32 @@
+{%- comment -%}
+One entry of _data/publications.yml, passed as include.p.
+{%- endcomment -%}
+{%- assign p = include.p -%}
+<li class="pub">
+    <p class="pub-title">{{ p.title }}</p>
+    <p class="pub-authors">
+        {%- for a in p.authors -%}
+        {%- if a.me -%}<span class="me">{{ a.name }}</span>
+        {%- elsif a.url -%}<a href="{{ a.url }}">{{ a.name }}</a>
+        {%- else -%}{{ a.name }}
+        {%- endif -%}
+        {%- unless forloop.last %}, {% endunless -%}
+        {%- endfor -%}
+        {%- if p.author_order %} <span class="author-order">({{ p.author_order }} order)</span>{% endif -%}
+    </p>
+    <p class="pub-meta">
+        <span class="venue">{% if p.venue_url %}<a href="{{ p.venue_url }}">{{ p.venue }}</a>{% else %}{{ p.venue }}{% endif %}</span>
+        {%- for l in p.links %} · <a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+    </p>
+    {%- if p.note %}
+    <p class="pub-note">{{ p.note }}</p>
+    {%- endif %}
+    {%- if p.abstract and p.abstract.size > 0 %}
+    <details class="abstract">
+        <summary>Abstract</summary>
+        {%- for para in p.abstract %}
+        <p>{{ para }}</p>
+        {%- endfor %}
+    </details>
+    {%- endif %}
+</li>
