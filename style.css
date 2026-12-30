@@ -14,7 +14,7 @@
     --border: #e4e5e8;
     --chip: #edf1fa;
     --chip-neg: #f6e4e4;
-    --badge: #1b3a6b;
+    --badge: #b35900;
     --logo-invert: 0;
 }
 
@@ -31,7 +31,7 @@
         --border: #2c2f35;
         --chip: #25282e;
         --chip-neg: #3b2629;
-        --badge: #34558f;
+        --badge: #d9822b;
         --logo-invert: 1;
     }
 }
@@ -48,7 +48,7 @@
     --border: #2c2f35;
     --chip: #25282e;
     --chip-neg: #3b2629;
-    --badge: #34558f;
+    --badge: #d9822b;
     --logo-invert: 1;
 }
 
